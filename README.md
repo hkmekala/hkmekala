@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Harikrishna Mekala 👋
 
-<!--
-**hkmekala/hkmekala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer based in Bengaluru, building distributed systems for payments, trading, and AI platforms.
 
-Here are some ideas to get you started:
+Over the past 8 years I've worked on payment settlement infrastructure at large scale, real-time trading backends routing across global exchanges, and multi-tenant LLM gateway/platform systems — with a focus on idempotency, fault tolerance, and systems that stay correct under failure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently:** KeenAi Global · **Previously:** PayPal · smallcase
+
+**I work with:** Java · Go · TypeScript/Node.js · Python — AWS, Kubernetes, Terraform, Kafka, Redis, DynamoDB, MongoDB, gRPC, Temporal
+
+**Interested in:** distributed systems, infrastructure and developer platforms, reliability engineering, and building practical tools.
+
+🌐 [hkmekala.me](https://hkmekala.me)
